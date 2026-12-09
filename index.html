@@ -153,13 +153,22 @@
 
   .foot { margin: 18px 0 0; text-align: center; font-size: .78rem; font-weight: 600; color: var(--ink-mute); }
 
-  /* Tablet and desktop: a little more room */
+  /* Tablet: a little more room */
   @media (min-width: 700px) {
     .wrap { max-width: 560px; }
     .card { padding: 34px 34px 32px; }
     .links { gap: 12px; }
     .tile { min-height: 76px; padding: 14px 18px 14px 14px; }
     .badge { width: 50px; height: 50px; }
+  }
+  /* Desktop: two columns, last tile centered, all on one screen */
+  @media (min-width: 900px) {
+    .wrap { max-width: 780px; }
+    .signature { width: 280px; margin-bottom: 26px; }
+    .card { padding: 34px 40px 38px; }
+    .head { margin-bottom: 26px; }
+    .links { grid-template-columns: 1fr 1fr; gap: 14px; }
+    .links li:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 7px); }
   }
   /* Phones */
   @media (max-width: 420px) {
@@ -210,7 +219,7 @@
         </li>
         <li>
           <a class="tile" href="https://www.youtube.com/channel/UCTm6u7RHmxuaN5ivbM4G2bg" target="_blank" rel="noopener" aria-label="Pat Collins on YouTube, @patrickdcollins">
-            <span class="badge yt"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.75 15.5V8.5l6 3.5-6 3.5z"/></svg></span>
+            <span class="badge yt"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8.6 6.4v11.2l9.2-5.6z"/></svg></span>
             <span class="text"><span class="name">YouTube</span><span class="handle">@patrickdcollins</span></span>
             <span class="go" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
           </a>
